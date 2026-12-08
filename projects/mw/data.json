@@ -1,18 +1,6 @@
 {
   "shutdowns": [
     {
-      "endDate": "2026-12-08T14:00:28.377Z",
-      "guid": "4b368cc0-76f4-45ac-ac99-5d76ac21d7c5",
-      "hours": [
-        {
-          "fromDate": "2026-12-08T11:56:02.110Z",
-          "toDate": "2026-12-08T14:00:28.377Z"
-        }
-      ],
-      "message": "Błotka, Cegielnik, Czarne Błoto, Górsk, Przysiek, Rozgarty, Stary Toruń, Zławieś Wielka.",
-      "startDate": "2026-12-08T11:56:02.110Z"
-    },
-    {
       "endDate": "2026-12-15T13:00:00Z",
       "guid": "74ae0c6e-c9e6-4c91-bb9c-25242a3cb645",
       "hours": [
