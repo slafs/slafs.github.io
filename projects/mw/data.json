@@ -1,3 +1,16 @@
 {
-  "shutdowns": []
+  "shutdowns": [
+    {
+      "endDate": "2026-12-15T13:00:00Z",
+      "guid": "74ae0c6e-c9e6-4c91-bb9c-25242a3cb645",
+      "hours": [
+        {
+          "fromDate": "2026-12-15T07:30:00Z",
+          "toDate": "2026-12-15T13:00:00Z"
+        }
+      ],
+      "message": "Rozgarty ulica Polna 5, 12 , 201.",
+      "startDate": "2026-12-15T07:30:00Z"
+    }
+  ]
 }
